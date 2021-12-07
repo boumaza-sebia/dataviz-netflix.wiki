@@ -17,6 +17,11 @@ On travaille ici avec les données issues du compte Netflix partagé par les deu
 
 
 #### Organisation
-Travail en binôme dès que possible :-)
+- Utilisation des fonctions et issues de *Github*
+- Contact permanent via un canal discord.
+- Responsabilités : 
+  - Hana Sebia : design ; développement D3
+  - Tarik Boumaza : pré-traitement des données ; gestion du dépôt ; développement D3
+
 
 #### Esquisse
