@@ -1,7 +1,7 @@
 ### Document de cadrage
 
 #### Problème abordé
-Les plateformes de streaming connaissent un succès considérable et une croissance annuelle forte depuis leur apparition. Séries, films, documentaires et même dessin animés sont proposés aux utilisateurs, leur offrant un contenu large pour un tarif mensuel proche de celui d'un ticket de cinéma. Ce projet proposera par exemple aux utilisateurs d'une plateforme de streaming de se rendre compte des contenus consommés.
+Les plateformes de streaming connaissent un succès considérable et une croissance annuelle forte depuis leur apparition. Séries, films, documentaires et même dessin animés sont proposés aux utilisateurs, leur offrant un contenu large pour un tarif mensuel proche de celui d'un ticket de cinéma. Ce projet proposera aux utilisateurs d'une plateforme de streaming de se rendre compte du temps passé sur ces plateformes et des contenus consommés.
 
 #### Public visé
 Dans l'absolu, tout utilisateur de la plateforme de streaming à laquelle on s'intéressera particulièrement : **Netflix**. On permettra par exemple : 
@@ -10,7 +10,7 @@ Dans l'absolu, tout utilisateur de la plateforme de streaming à laquelle on s'i
 - D'identifier la part de contenu visionné par tous les utilisateurs du compte.
 
 #### Source de données
-On travaille ici avec les données issues du compte Netflix partagé par les deux auteurs.
+On travaillera dans un premier temps avec les données issues du compte Netflix partagé par les deux auteurs dont on dispose. On intégrera par la suite des données d'autres utilisateurs si possible. 
 
 
 #### Travaux liés
