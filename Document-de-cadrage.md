@@ -1,5 +1,3 @@
-### Document de cadrage
-
 #### Problème abordé
 Les plateformes de streaming connaissent un succès considérable et une croissance annuelle forte depuis leur apparition. Séries, films, documentaires et même dessin animés sont proposés aux utilisateurs, leur offrant un contenu large pour un tarif mensuel proche de celui d'un ticket de cinéma. Ce projet proposera aux utilisateurs d'une plateforme de streaming de se rendre compte du temps passé sur ces plateformes et des contenus consommés.
 
@@ -14,21 +12,31 @@ On travaillera dans un premier temps avec les données issues du compte Netflix 
 
 
 #### Travaux liés
-***GFK SVOD Tracker*** : Une enquête continue en ligne qui suit la consommation quotidienne sur les plus grandes plateformes de SVOD (Subscription Video on Demand). Une des visualisations publiées met en évidence comment les différentes tranches d’âge se comportent avec la SVOD,  que ce soit avec Netflix, Amazon ou Now TV. Ce type de visualisation nous permettra de représenter le temps de visionnage moyen et son évolution pour chaque utilisateur.
-[]
 
-***Statista*** : Un portail en ligne offrant des statistiques issues de données d’instituts, d'études de marché et d'opinion ainsi que de données provenant du secteur économique.
+Quelques travaux de visualisation de données concernant les plateformes de streaming :
 
-Ce portail a effectué une étude comparative sur la consommation audiovisuelle. Une visualisation a été publié montrant la consommation de vidéo en France selon le temps moyen de vionnage quotidien par support.
-[]
+***GFK SVOD Tracker*** : Il s'agit d'une enquête continue en ligne qui suit la consommation quotidienne sur les plus grandes plateformes de SVOD (Subscription Video on Demand). Une des visualisations publiées montre comment les différentes tranches d’âge se comportent avec la SVOD,  que ce soit avec *Netflix*, *Amazon* ou *Now TV*. Ce type de visualisation permet de représenter le temps de visionnage moyen et son évolution pour chaque utilisateur.
 
-Ils ont également publié plusieurs visualisations en rapport avec les données issues de la plateforme Netflix. Parmi elles : 
+<img src="https://d1fmx1rbmqrxrr.cloudfront.net/zdnet/i/edit/ne/2019/08/Tracker002.png" width="600" height="300" />
+
+
+***Statista*** : Il s'agit d'un portail en ligne offrant des statistiques issues de données d’instituts, d'études de marché et d'opinion ainsi que de données provenant du secteur économique.
+
+Ce portail a effectué une étude comparative sur la consommation audiovisuelle. Il est l'auteur d'une visualisation montrant la consommation de vidéos en France selon le temps moyen de visionnage quotidien par support.
+
+
+<img src="https://cdn.statcdn.com/Infographic/images/normal/23566.jpeg" width="400" height="400" />
+
+Il a également publié plusieurs visualisations en rapport avec les données issues de la plateforme Netflix. Parmi elles :
+ 
 - Les séries les plus regardées (au moins 2 minutes de visionnage) dans les 28 jours suivant la version du 12/10/2021.
-[]
-- Les types de films les plus regardés en ligne.
-[]
-    
 
+
+<img src="https://cdn.statcdn.com/Infographic/images/normal/25957.jpeg" width="400" height="400" />
+
+- Les types de films les plus regardés en ligne.
+
+<img src="https://cdn.statcdn.com/Infographic/images/normal/25894.jpeg" width="400" height="400" />
 
 #### Organisation
 - Utilisation des fonctions et issues de *Github*
