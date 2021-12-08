@@ -14,6 +14,9 @@ On travaillera dans un premier temps avec les données issues du compte Netflix 
 
 
 #### Travaux liés
+**GFK SVOD Tracker** : Une enquête continue en ligne qui suit la consommation quotidienne sur les plus grandes plateformes de SVOD (Subscription Video on Demand). 
+
+**Statista** : 
 
 
 #### Organisation
