@@ -22,7 +22,7 @@ Quelques travaux de visualisation de données concernant les plateformes de stre
 
 ***Statista*** : Il s'agit d'un portail en ligne offrant des statistiques issues de données d’instituts, d'études de marché et d'opinion ainsi que de données provenant du secteur économique.
 
-Ce portail a effectué une étude comparative sur la consommation audiovisuelle. Il est l'auteur d'une visualisation montrant la consommation de vidéos en France selon le temps moyen de visionnage quotidien par support.
+Ce portail a effectué une étude comparative sur la consommation audiovisuelle. Il est l'auteur d'une visualisation montrant la consommation de vidéos en France selon le temps moyen de visionnage quotidien par support. Nous pourrons utiliser ce type de visualisation pour montrer les plateformes les plus utilisées par chaque utilisateur.
 
 
 <img src="https://cdn.statcdn.com/Infographic/images/normal/23566.jpeg" width="400" height="400" />
@@ -37,6 +37,8 @@ Il a également publié plusieurs visualisations en rapport avec les données is
 - Les types de films les plus regardés en ligne.
 
 <img src="https://cdn.statcdn.com/Infographic/images/normal/25894.jpeg" width="400" height="400" />
+
+Ces deux visualisations représentent deux tâches que notre projet permettera d'effectuer. 
 
 #### Organisation
 - Utilisation des fonctions et issues de *Github*
