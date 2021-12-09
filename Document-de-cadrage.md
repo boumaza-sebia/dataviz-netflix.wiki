@@ -49,3 +49,7 @@ Ces deux visualisations représentent deux tâches que notre projet permettera d
 
 
 #### Esquisse
+
+[[img/1.PNG]]
+[[img/2.PNG]]
+[[img/3.PNG]]
