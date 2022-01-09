@@ -15,11 +15,11 @@ Pour répondre aux problématiques posées et après avoir tenu compte des criti
 ## Suivi
 
 #### 21-12-2021
-Première ébauche de la visualisation centrale
+Première ébauche de la visualisation centrale. Les données ont été traitées de façon à construire une matrice d'adjecence. Le code du TP4 a servi de base pour avoir un premier affichage des carrés.  
 ![2021-12-21](./img/avancees/2021-12-21.png)
 
 #### 25-12-2021
-- La première visualisation est désormais très avancée. De petites améliorations stylistiques ont été réalisées, mais on peut désormais changer de profil (bouton radio html) et l'ajout des labels (jours, semaines) a été effectué.
+- La première visualisation est désormais très avancée. De petites améliorations stylistiques ont été réalisées, mais on peut désormais changer de profil (bouton radio) et l'ajout des labels (jours, semaines) a été effectué.
 - Première version de la visualisation 2 permettant de représenter la répartition du temps de visionnage par utilisateur.
 Cependant, l'idée d'ajouter la répartition film/série est abandonnée. En effet, l'information n'est pas contenue dans les données fournies par la plateforme *Netflix*. De plus, certains films sont nommés "FILM chapitre N", ce qui rend la distinction difficile. 
 ![2021-12-25](./img/avancees/2021-12-25.png)
@@ -29,8 +29,11 @@ Ajout de la visualisation 3 permettant de représenter le temps de visionnage he
 ![2021-12-30](./img/avancees/2021-12-30.png)
 
 #### 31-12-2021
-Première ébauche de la visualisation 4 permettant de représenter les contenus visionnés par chacun des profils en tenant compte du temps de visionnage. 
+Première ébauche de la visualisation 4 permettant de représenter les contenus visionnés par chacun des profils en tenant compte du temps de visionnage. Nous nous sommes inspiré du code présent sur le site [Observable](https://observablehq.com/@d3/bubble-chart). Cependant, la palette utilisée est ordinale et donc attribue une couleur différente à chaque profil ("Hana","Tarik","Both"). Or, il existe des contenus visionnés par les deux utilisateurs et cette information se trouve dans chacun de leur profil séparemment. Le résultat de l'affichage est donc deux bulles de tailles et couleurs différentes (si temps de visionnage différent) avec le même contenu. Une adaptation du code est envisagé pour assurer la cohérence de la visualisation.
 ![2021-12-31](./img/avancees/2021-12-31.png)
+
+#### 01-01-2022
+![2022-01-01](./img/avancees/2022-01-01.png)
 
 #### 06-01-2022
 Réorganisation de la page. Beaucoup d'améliorations sont notables : harmonisation des couleurs, modifications de styles, etc. On se rapproche de l'esquisse et de l'objectif. 
