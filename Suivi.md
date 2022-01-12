@@ -48,3 +48,10 @@ Version avancée
 ![2022-01-08](./img/avancees/2022-01-08.png)
 
 
+#### 12-01-2022
+Version après démo qui tient compte des remarques de l'encadrant:
+- "Both" renommé "Together" pour plus de clarté
+- Retrait des cadres et réecritures et des titres
+- Modification de la légende la visualisation 1
+![2022-01-12](./img/avancees/2022-01-12.png)
+
