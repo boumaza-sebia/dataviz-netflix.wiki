@@ -50,6 +50,6 @@ Ces deux visualisations représentent deux tâches que notre projet permettera d
 
 #### Esquisses
 
-<img src="https://raw.githubusercontent.com/wiki/boumaza-sebia/dataviz-netflix/img/1.JPG" width="400" height="300" />
-<img src="https://raw.githubusercontent.com/wiki/boumaza-sebia/dataviz-netflix/img/2.JPG" width="400" height="200" />
-<img src="https://raw.githubusercontent.com/wiki/boumaza-sebia/dataviz-netflix/img/3.JPG" width="400" height="320" />
+<img src="https://raw.githubusercontent.com/wiki/boumaza-sebia/dataviz-netflix/img/esquisses/1.JPG" width="400" height="300" />
+<img src="https://raw.githubusercontent.com/wiki/boumaza-sebia/dataviz-netflix/img/esquisses/2.JPG" width="400" height="200" />
+<img src="https://raw.githubusercontent.com/wiki/boumaza-sebia/dataviz-netflix/img/esquisses/3.JPG" width="400" height="320" />
