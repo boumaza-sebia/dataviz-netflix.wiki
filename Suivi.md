@@ -29,10 +29,12 @@ Ajout de la visualisation 3 permettant de représenter le temps de visionnage he
 ![2021-12-30](./img/avancees/2021-12-30.png)
 
 #### 31-12-2021
-Première ébauche de la visualisation 4 permettant de représenter les contenus visionnés par chacun des profils en tenant compte du temps de visionnage. Nous nous sommes inspiré du code présent sur le site [Observable](https://observablehq.com/@d3/bubble-chart). Cependant, la palette utilisée est ordinale et donc attribue une couleur différente à chaque profil ("Hana","Tarik","Both"). Or, il existe des contenus visionnés par les deux utilisateurs et cette information se trouve dans chacun de leur profil séparemment. Le résultat de l'affichage est donc deux bulles de tailles et couleurs différentes (si temps de visionnage différent) avec le même contenu. Une adaptation du code est envisagé pour assurer la cohérence de la visualisation.
+Première ébauche de la visualisation 4 permettant de représenter les contenus visionnés par chacun des profils en tenant compte du temps de visionnage. Nous nous sommes inspirés du code présent sur le site [Observable](https://observablehq.com/@d3/bubble-chart). Cependant, la palette utilisée est ordinale et donc attribue une couleur différente à chaque profil ("Hana","Tarik","Together"). Or, il existe des contenus visionnés par les deux utilisateurs et cette information se trouve dans chacun de leur profil séparemment. Le résultat de l'affichage est donc deux bulles de tailles et couleurs différentes (si temps de visionnage différent) avec le même contenu. Une adaptation du code est envisagée pour permettre la cohérence de la visualisation.
 ![2021-12-31](./img/avancees/2021-12-31.png)
 
 #### 01-01-2022
+Pour apporter une solution au problème expliqué précédemment, nous avons réalisé un pré-traitement des données de visionnage. Nous avons regroupé les contenus visionnés à la fois par les deux profils ("Hana" et "Tarik") et le profil "Together" et nous leur avons attribué une valeur réelle comprise entre [0, 1]. Si un film/série est visionné(e) uniquement par "Hana", la valeur attribué est 0. Si c'est uniquement visionné par le profil "Tarik" la valeur est 1, sinon la valeur est entre  0 et 1 selon la durée de visionnage des deux profils.
+Nous avons également ajouté un tooltip pour afficher la durée totale de visionnage.
 ![2022-01-01](./img/avancees/2022-01-01.png)
 
 #### 06-01-2022
@@ -47,4 +49,11 @@ Version avancée
 - Ajout de texte, de titre, du footer. 
 ![2022-01-08](./img/avancees/2022-01-08.png)
 
+
+#### 12-01-2022
+Version après démo qui tient compte des remarques de l'encadrant:
+- "Both" renommé "Together" pour plus de clarté
+- Retrait des cadres et réecritures et des titres
+- Modification de la légende la visualisation 1
+![2022-01-12](./img/avancees/2022-01-12.png)
 
