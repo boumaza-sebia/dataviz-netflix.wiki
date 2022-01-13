@@ -5,10 +5,13 @@
 
 Pour répondre aux problématiques posées et après avoir tenu compte des critiques formulées par la peer-review et des remarques de l'encadrant, nous avons opté pour la construction d'une page contenant 4 visualisations.
 
-- ***Visualisation 1*** (*centrale*) : représentation du temps de visionnage par utilisateur. Utilisation d'un "*calendar chart*".
+D'abord, on peut sélectionner un profil parmi  3 pour 2 utilisateurs différents : "Hana", "Tarik" et "together" qui est le profil commun aux utilisateurs lorsqu'ils visionnent ensemble.
+
+
+- ***Visualisation 1*** (*centrale*) : représentation du temps de visionnage par utilisateur. Utilisation d'un "*calendar chart*". Cette visualisation permet de distinguer les jours de l'année durant lesquelles l'utilisation de la plateforme a été plus ou moins importante pour l'utilisateur sélectionné. Plus la couleur est foncée, plus le temps de visionnage est élevé. On intégrera également un tooltip pour détailler les contenus visionnés chaque jour.
 - ***Visualisation 2*** : représentation de la répartition du temps de visionnage par appareil pour chaque utilisateur et la distinction film/série. Utilisation de *pie-chart*. 
 - ***Visualisation 3*** : représentation du temps de visionnage hebdomadaire cumulé par les utilisateurs. Utilisation d'un *stacked area chart*.
-- ***Visualisation 4*** : représentation des contenus visionnés par les utilisateurs pour mettre en avant les contenus communs et les différences. Utilisation d'un *bubble chart*.
+- ***Visualisation 4*** : représentation des contenus visionnés par les utilisateurs pour mettre en avant les contenus communs et les différences. Utilisation d'un *bubble chart*. la taille de la bulle est proportionnelle à la durée de visionnage. Nous utiliserons une palette de couleur pour distinguer les différents profils.
 
 ![Esquisse objectif](./img/esquisses/esquisse-objectif.png)
 
